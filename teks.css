@@ -1,0 +1,9 @@
+body {
+    font-family: Arial, sans-serif;
+}
+header, nav, main, footer {
+    padding: 20px;
+}
+header, footer {
+    text-align: center;
+}
